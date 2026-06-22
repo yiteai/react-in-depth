@@ -41,9 +41,9 @@
 ---
 ## 中文版
 
-# JSX 本质与编译过程
+# React 实战：从 Hooks 到源码
 
-> JSX 不是 HTML——深入编译转换、createElement 调用链与 React 19 新 JSX 变换
+> 系统掌握 React 19 全貌：JSX 编译原理、Hooks 底层机制、状态管理选型、性能优化体系、工程化最佳实践，直到 Fiber 架构与 Reconciler 源码解析。覆盖 React 18→19 核心变更，适合初学者到架构师的完全指南。28章，完全免费。
 
 **📖 在线免费阅读全文:[https://tools.yiteai.com/books/react](https://tools.yiteai.com/books/react)**
 
